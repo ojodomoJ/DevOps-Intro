@@ -35,4 +35,15 @@ C:\Windows\System32>curl -s http://localhost:8080/notes  | python3 -m json.tool
 
 
 
+A screenshot of the Verified badge on your platform's PR/commit page
+        <img width="1898" height="923" alt="image" src="https://github.com/user-attachments/assets/07d787a3-04de-4765-80a6-c3ced09830fa" />
+
+
+
+
+A 2-3 sentence explanation: why signed commits matter (referencing the xz-utils March 2024 story from Lecture 1)
+ Signed commits matter because they provide cryptographic proof of who signed a change and help ensure the commit hasn't been tempered with. A verified badge proves signature authenticity
+
+
+
         
